@@ -1,4 +1,5 @@
 .astro/
 .env
+.netlify/
 dist/
 node_modules/
